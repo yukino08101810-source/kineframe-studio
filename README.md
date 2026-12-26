@@ -25,22 +25,25 @@
 
 ---
 
-## 📸 实拍效果预览
+## 📸 v1.5 真机样机 & 多镜头实拍效果预览
 
-### 1. Linear 暗黑效率工作台（实时 5 幕时间轴 + 一键预设）
-![影格工作台界面](./assets/01-studio-ui.png)
+### 1. v1.5 暗黑效率工作台（4 款设备真机样机 + 3 镜头多图聚焦）
+![影格 v1.5 工作台界面](./assets/01-studio-ui.png)
 
-### 2. 第 2 幕 · 智能运镜聚焦与模拟光标点击波纹
-![智能运镜聚焦](./assets/02-spotlight.png)
+### 2. 镜头 1 · MacBook Pro 金属真机 + 玻璃流光扫边 + 聚光灯点击
+![MacBook 真机镜头 1](./assets/02-spotlight.png)
 
-### 3. 第 3 幕 · Bento 磨砂玻璃滚动数据卡片
-![Bento 数据卡片](./assets/03-bento-metrics.png)
+### 3. 镜头 2 · 多镜头智能分镜与声画卡点波形（支持 1–3 张截图丝滑串联）
+![MacBook 真机镜头 2](./assets/03-bento-metrics.png)
 
-### 4. 第 4 幕 · 赛博终端实时打字与压测输出（开源 / CLI 宣发）
-![赛博终端模板](./assets/04-cyber-terminal.png)
+### 4. 镜头 3 · 本地 WebCodecs 1080p60 硬件编码完成页
+![MacBook 真机镜头 3](./assets/04-cyber-terminal.png)
 
-### 5. 9:16 竖屏原生构图 · 瑞士红黑编辑（B站 / 视频号科普）
-![9:16 瑞士红黑竖屏](./assets/05-swiss-portrait-9x16.png)
+### 5. 9:16 竖屏原生构图 · iPhone 16 Pro 钛金属样机 + 灵动岛（抖音 / 视频号）
+![9:16 iPhone 真机竖屏](./assets/05-swiss-portrait-9x16.png)
+
+### 6. 16:9 横屏原生构图 · iPhone 16 Pro 居中 + 左右浮动卖点指标（官网 / V2EX / B站）
+![16:9 iPhone 真机横屏](./assets/06-iphone-landscape.png)
 
 ---
 
